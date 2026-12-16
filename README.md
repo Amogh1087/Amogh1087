@@ -5,7 +5,7 @@
 
 <img src="./assets/about-life.svg?v=1" alt="About me. Student in Pune exploring web development. Interests: Gaming, Linux customization and exploration, Old Hindi Songs." width="100%">
 
-<img src="./assets/stack.svg?v=1" alt="Current: C, C++, HTML (Basic), GitHub (Basic), VS Code, Arch Linux operating system. Future learning goals, not current skills: CSS, JavaScript, Responsive Design, DOM Manipulation, REST APIs, Accessibility, React, TypeScript, Next.js, Tailwind CSS, Node.js, Express.js, MongoDB, PostgreSQL, Git, npm, Browser DevTools, Deployment and Hosting" width="100%">
+<img src="./assets/stack.svg?v=1" alt="Current: C, C++, HTML (Basic), GitHub (Basic), VS Code, Arch Linux operating system. Future learning goals, not current skills: CSS, JavaScript, Responsive Design, DOM Manipulation, REST APIs, Accessibility, React, TypeScript, Next.js, Tailwind CSS, Node.js, Express.js, MongoDB, PostgreSQL, Git" width="100%">
 
 ## Projects
 
