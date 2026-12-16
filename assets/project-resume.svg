@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200" role="img" aria-label="Team project: AI Resume Analyzer. Python, FastAPI, Gemini AI">
+<defs><linearGradient id="p0-g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2bd9ff"/><stop offset="1" stop-color="#ff4f8b"/></linearGradient>
+<pattern id="p0-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#f5f5f5" opacity=".09"/></pattern></defs>
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:14 6;animation:p-f 1.5s linear infinite}@keyframes p-f{to{stroke-dashoffset:-40}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="798" height="198" rx="28" fill="#0b0a17"/><rect x="1" y="1" width="798" height="198" rx="28" fill="url(#p0-dots)"/>
+<rect x="1" y="1" width="798" height="198" rx="28" fill="none" stroke="url(#p0-g)" stroke-opacity=".7" stroke-width="1.5"/>
+<g transform="translate(630 100)" fill="none" stroke="#2bd9ff" stroke-width="4"><rect x="-60" y="-75" width="120" height="150" rx="10"/><path d="M-40 -45h80"/><path d="M-40 -20h60"/><path d="M-40 5h72"/><path d="M-40 30h46"/><path class="flow" d="M-72-5H72" stroke="#ff4f8b"/></g><text x="44" y="56" font-size="24" fill="#ff4f8b" >Team project</text><text x="44" y="112" font-size="42" fill="#f5f5f5" font-weight="725">AI Resume</text><text x="44" y="160" font-size="42" fill="#f5f5f5" font-weight="725">Analyzer</text></svg>

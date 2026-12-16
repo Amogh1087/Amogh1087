@@ -1,0 +1,45 @@
+name: Update snake
+
+on:
+  schedule:
+    - cron: "47 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Share one lock with the dashboard workflow so both jobs cannot push at once.
+concurrency:
+  group: ${{ github.repository }}-profile-assets
+  cancel-in-progress: false
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Amogh1087
+          outputs: |
+            assets/snake.svg?color_snake=#ff4f8b&color_dots=#1c1a33,#14506b,#1b7f9e,#23add0,#2bd9ff
+
+      - name: Commit and push generated snake
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake.svg
+          if git diff --cached --quiet; then
+            echo "Snake is unchanged; no commit needed."
+            exit 0
+          fi
+          git commit -m "Update snake"
+          git fetch origin "$GITHUB_REF_NAME"
+          git rebase "origin/$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

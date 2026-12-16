@@ -1,21 +1,44 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-static.svg?v=1">
+  <img src="./assets/hero.svg?v=1" alt="Amogh Pitake, student in Pune, India, exploring web development" width="100%">
+</picture>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/amogh-pitake) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Amogh1087) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pitakeamogh@gmail.com) 
+<img src="./assets/about-life.svg?v=1" alt="About me. Student in Pune exploring web development. Interests: Gaming, Linux customization and exploration, Old Hindi Songs." width="100%">
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Amogh1087&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Amogh1087&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Amogh1087&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="./assets/stack.svg?v=1" alt="Current: C, C++, HTML (Basic), GitHub (Basic), VS Code, Arch Linux operating system. Future learning goals, not current skills: CSS, JavaScript, Responsive Design, DOM Manipulation, REST APIs, Accessibility, React, TypeScript, Next.js, Tailwind CSS, Node.js, Express.js, MongoDB, PostgreSQL, Git, npm, Browser DevTools, Deployment and Hosting" width="100%">
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Amogh1087&theme=dark&no-frame=false&no-bg=false&margin-w=4)
+## Projects
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Amogh1087&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<a href="https://github.com/Amogh1087/CPPS_Project"><img src="./assets/project-resume.svg?v=1" alt="Team project: AI Resume Analyzer" width="100%"></a>
 
----
-[![](https://komarev.com/ghpvc/?username=Amogh1087&icon=1&color=1)](https://visitcount.itsvg.in)
+Team project: a full-stack app that uses Google's Gemini AI to score PDF or DOCX resumes against a target role. It shows progress indicators and interview probability, writes a cover letter and exports a Word report.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Technologies:** Python, FastAPI, HTML, CSS, JavaScript, Google Gemini AI
+
+[AI Resume Analyzer repository](https://github.com/Amogh1087/CPPS_Project)
+
+<a href="https://github.com/Amogh1087/MC_Project"><img src="./assets/project-fourier.svg?v=1" alt="Team project: Fourier Series: Signal and Noise" width="100%"></a>
+
+Team project: an interactive lesson for first-year engineering students. Includes a wave builder, live synthesis, spectrum and phasor views, noise cancellation with SNR, six real-world examples and a randomized 10-question quiz.
+
+**Technologies:** HTML, CSS, Vanilla JavaScript, HTML Canvas
+
+[Fourier Series: Signal & Noise repository](https://github.com/Amogh1087/MC_Project)
+
+<a href="https://github.com/avimundra25/Drone-Simulator"><img src="./assets/project-drone.svg?v=1" alt="Team project: Autonomous Drone AI Simulator" width="100%"></a>
+
+Team project: a drone crosses a 10×10 grid with random obstacles. It uses custom A* and a state machine (IDLE, MOVING, SEEKING_FUEL), seeks fuel below 20% battery and streams telemetry at 10 Hz.
+
+**Technologies:** C++17, Crow, WebSockets, Nlohmann JSON, HTML5 Canvas, JavaScript, Linux, GitHub Codespaces
+
+[Autonomous Drone AI Simulator repository](https://github.com/avimundra25/Drone-Simulator)
+
+<img src="./assets/id-dashboard.svg?v=1" alt="GitHub identity card for Amogh1087" width="100%">
+
+<img src="./assets/snake.svg?v=1" alt="Snake animation of the GitHub contribution grid" width="100%">
+
+<img src="./assets/connect.svg?v=1" alt="Connect with Amogh Pitake" width="100%">
+
+[GitHub](https://github.com/Amogh1087) · [LinkedIn](https://www.linkedin.com/in/amogh-pitake) · [Email](mailto:pitakeamogh@gmail.com)
+
+<img src="./assets/footer.svg?v=1" alt="Curiosity in. Code out. Repeat. btw, I use Arch." width="100%">
